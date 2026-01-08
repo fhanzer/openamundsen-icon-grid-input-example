@@ -1,0 +1,25 @@
+domain: rofental
+start_date: 2019-01-01
+end_date: 2022-12-31
+resolution: 50
+timestep: "h"
+crs: "epsg:32632"
+timezone: 1
+results_dir: results
+
+input_data:
+  grids:
+    dir: grids
+
+  meteo:
+    format: callback
+
+output_data:
+  grids:
+    format: memory
+    variables:
+      - var: meteo.temp
+      - var: meteo.precip
+      - var: meteo.rel_hum
+      - var: meteo.sw_in
+      - var: meteo.wind_speed
